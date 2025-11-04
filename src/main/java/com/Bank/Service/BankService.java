@@ -1,5 +1,6 @@
 package com.Bank.Service;
 
+import java.util.Comparator;
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -25,4 +26,8 @@ public class BankService {
 	public String getBranch1(int ifsc) {
         return md.getBranch1(ifsc);
     }
+	public String getDeleteByiad(int b) {
+	    return md.getDeleteById(b);
+	}
+			
 }

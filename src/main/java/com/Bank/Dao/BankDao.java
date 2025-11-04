@@ -23,5 +23,9 @@ public class BankDao {
 		// TODO Auto-generated method stub
 		return mr.getBranch1(ifsc);
 	}
+	public String getDeleteById(int b) {
+		mr.deleteById(b);
+		return "Delete Successfully";
+	}
 
 }
